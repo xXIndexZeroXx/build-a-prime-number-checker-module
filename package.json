@@ -1,1 +1,10 @@
-[object Object]
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "A small module that checks whether a number is prime",
+  "keywords": ["prime", "number", "math"],
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "commonjs",
+  "main": "index.js"
+}
